@@ -1,9 +1,9 @@
-# potfolio-tpsit-5a - Lorenzo Montoni
+# Poetfolio TPSIT - Lorenzo Montoni
 
 Classe 5A, Anno scolastico 2026/2027
 
 ## Chi sono
-[due o tre righe su di me]
+Sono Montoni Lorenzo, ho 18 anni e vivo a Castel Gandolfo
 
 ## Argomenti svolti
 - Unità 1: [titolo dal libro]
