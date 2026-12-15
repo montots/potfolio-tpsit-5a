@@ -9,5 +9,5 @@ Sono Montoni Lorenzo, ho 18 anni e vivo a Castel Gandolfo
 - Unità 1: Sistemi distruibuiti
 - Unità 2: Evoluzione dei sistemi distribuiti
 - Unità 3: Modello client-server
-- Unità 4: Sistema sincronizzato
+- Unità 4: Sistema centralizzato
 - Unità 5: Lo sviluppo SW: DevOps, SRE e CI/CD
