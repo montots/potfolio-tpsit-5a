@@ -1,0 +1,5 @@
+- Commit: In un sistema di controllo versione (come Git), è l'azione di registrare e salvare in modo permanente un gruppo di modifiche apportate ai file di un progetto, creando un punto di riferimento nella cronologia.
+- DevOps: Una cultura e un insieme di pratiche che uniscono gli sviluppatori di software (Dev) e i team di gestione IT/operazioni (Ops) per velocizzare lo sviluppo e migliorare l'affidabilità dei rilasci.
+- Rollback: L'azione di annullare le modifiche recenti e ripristinare una versione precedente e funzionante di un software o di un sistema, solitamente a causa di un bug o di un errore critico.
+- Github: Una piattaforma web basata su Git che permette di archiviare, gestire e condividere codice sorgente, facilitando la collaborazione tra programmatori in tutto il mondo.
+- Repository: Lo spazio di archiviazione (locale o remoto) in cui sono custoditi tutti i file di un progetto software insieme alla cronologia completa delle modifiche.
